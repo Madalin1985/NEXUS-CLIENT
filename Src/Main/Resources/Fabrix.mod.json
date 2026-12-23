@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "nexusclient",
+  "version": "1.0.1",
+  "name": "NEXUS CLIENT",
+  "description": "Minecraft 26.2 Fabric PvP HUD Client",
+  "authors": ["NEXUS"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.nexus.client.NexusClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
